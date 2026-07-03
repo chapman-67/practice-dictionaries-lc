@@ -83,8 +83,24 @@ TRANSACTIONS_DB = [
 #     print(f"Total salary for {key}: {dept_sal / len(dept)}")
 #
 # print(f"average salary: {total_salary / total_employees}")
-
-EMPLOYEE_DB["sales"]["diana"]["salary"] = 3500
-EMPLOYEE_DB["tech"].pop("charlie")
-print(EMPLOYEE_DB)
-
+#
+# EMPLOYEE_DB["sales"]["diana"]["salary"] = 3500
+# EMPLOYEE_DB["tech"].pop("charlie")
+# print(EMPLOYEE_DB)
+#
+# active_clients = [transaction for transaction in TRANSACTIONS_DB
+#                   if transaction["status"] == "success"]
+#
+# print(active_clients)
+#
+# high_value = [t for t in TRANSACTIONS_DB if t["amount"] > 10000]
+# print(high_value)
+#
+# refund = [t["amount"] for t in TRANSACTIONS_DB if t["category"] == "refund"]
+# print(refund)
+#
+# incomes = [transaction["amount"] for transaction in TRANSACTIONS_DB if transaction["status"] == "success"]
+# print(sum(incomes))
+#
+# rej_clients = [transaction["client"] for transaction in TRANSACTIONS_DB if transaction["status"] == "failed"]
+# print(*rej_clients)
