@@ -57,3 +57,11 @@ RAW_PRICES = [
 #                     for transaction in transactions
 #                     if transaction > 10000]
 # print(vip_transactions)
+#
+# cleaned_messages = [log.replace("ERROR:", "").strip() for log in SERVER_LOGS if log.startswith("ERROR")]
+# print(cleaned_messages)
+
+valid_prices = [float(price[1:]) for price in RAW_PRICES if price.startswith("$")]
+print(valid_prices)
+
+
